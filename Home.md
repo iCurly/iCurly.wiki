@@ -4,6 +4,7 @@ The "iCurly" (sh/shell) script collection can download files from one click host
 ### What is iCurly not and what can't it do?
 - till now only few OCHs are supported
 - till now only freeloading is supported
+- till now no captcha support
 
 ### What is required to run iCurly?
 - internet connection
