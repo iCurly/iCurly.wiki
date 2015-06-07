@@ -15,7 +15,7 @@ The "iCurly" (sh/shell) script collection can download files from one click host
 - "sed": stream editor
 - "grep": regex filter
 - "tr": pattern replacing
-"curl" - download the launch page / sending post requests / downloading the file
+- "curl": download the launch page / sending post requests / downloading the file
 
 ### Why was iCurly written?
 - curiosity
