@@ -25,6 +25,12 @@ The "iCurly" (sh/shell) script collection can download files from one click host
 - I take **no** money!
 - I accept source code / the scripts are quite self explanatory and commented on certain steps
 
+### Security
+- A word of caution: a shell script can do anything to your computer like any other program does
+- You can check the source code yourself. Even as a non programmer its small and I try to comment it well enough
+- don't run these shell scripts as root!
+- **keep curl up to date**: Curl is dependent on libraries like OpenSSL if that certain OpenSSL version had a vulnerability curl will inherit that and be exploitable. Curl itself does processing of data from the web and could also be exploited.
+
 ### Reduced dependencies:
 - not requiring to install bash
 - not requiring to install java 
