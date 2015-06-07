@@ -12,9 +12,9 @@ The "iCurly" (sh/shell) script collection can download files from one click host
 - only one additional tool(curl) + your basic Raspbian or FreeBSD(base) distro
 
 ### Tools used within the scripts
-"sed"  - stream editor
-"grep" - regex filter
-"tr"   - pattern replacing
+- "sed": stream editor
+- "grep": regex filter
+- "tr": pattern replacing
 "curl" - download the launch page / sending post requests / downloading the file
 
 ### Why was iCurly written?
