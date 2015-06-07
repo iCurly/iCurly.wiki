@@ -22,7 +22,7 @@ The "iCurly" (sh/shell) script collection can download files from one click host
 - gotten sick/annoyed/angry over the monopoly that Jdownloader has with its addware ladden installer and hideous promotion tactics
 
 ### What can you do to contribute?
-- I take money!
+- I take **no** money!
 - I accept source code / the scripts are quite self explanatory and commented on certain steps
 
 ### Reduced dependencies:
