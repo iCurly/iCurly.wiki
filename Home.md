@@ -1,6 +1,8 @@
 ### What is iCurly and what can it do?
 The "iCurly" (sh/shell) script collection can download files from one click hosters (OCH)
 
+(inspired by the deprecated pyLoad)
+
 ### What is iCurly not and what can't it do?
 - till now only few OCHs are supported
 - till now only freeloading is supported
