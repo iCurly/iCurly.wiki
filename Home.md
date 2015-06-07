@@ -19,7 +19,7 @@ The "iCurly" (sh/shell) script collection can download files from one click host
 
 ### Why was iCurly written?
 - curiosity
-- gotten sick/annoyed/angry over the monopol that Jdownloader has with its addware ladden installer and hideous promotion tactics
+- gotten sick/annoyed/angry over the monopoly that Jdownloader has with its addware ladden installer and hideous promotion tactics
 
 ### What can you do to contribute?
 - I take money!
