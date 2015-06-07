@@ -21,6 +21,14 @@ The "iCurly" (sh/shell) script collection can download files from one click host
 - curiosity
 - gotten sick/annoyed/angry over the monopoly that Jdownloader has with its addware ladden installer and hideous promotion tactics
 
+### Why was iCurly written in sh/shell?
+- well working regex tools
+- it's the simplest way to get a basic working model
+- the implementation was extremely rapid and easy (20 minutes to get the first simple script running)
+- These shell scripts are dead simple you don't need to crawl through much code to understand how they work.
+- another downloader module can be implemented in approx. 3 minutes
+- no recompilation needed / write and test
+
 ### What can you do to contribute?
 - I take **no** money!
 - I accept source code / the scripts are quite self explanatory and commented on certain steps
